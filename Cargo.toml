@@ -9,7 +9,7 @@ readme = "README.md"
 keywords = ["graph", "tree", "event-sourcing", "op-log", "forest"]
 categories = ["data-structures", "no-std", "wasm"]
 # What the published crate holds: the code, its benchmarks, and the documents a user needs. The rest
-# (Tend's design history, agent and CI files) stays in the repository.
+# (the design history, agent and CI files) stays in the repository.
 include = [
     "src/**/*.rs",
     "benches/**/*.rs",

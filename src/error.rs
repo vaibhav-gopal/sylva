@@ -1,7 +1,5 @@
 //! The one error type every layer returns: a change that doesn't apply, something missing,
 //! a log that doesn't verify, or what serialization, IO and SQLite report.
-//!
-//! tend: sylva/Foundation
 
 use alloc::string::String;
 

@@ -41,8 +41,6 @@
 //! assert_eq!(seen.len(), 2);
 //! # Ok::<(), sylva::Error>(())
 //! ```
-//!
-//! tend: sylva/Structures/Forest
 
 use alloc::{format, vec::Vec};
 
